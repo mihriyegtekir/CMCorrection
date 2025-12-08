@@ -517,7 +517,7 @@ def run_multi_input_dnn_inference(username_load_model_from: str = "areimers"):
 
     # where inputs/ and outputs/ live (your area)
     base_io_root = MULTI_INPUT_OUTPUT_ROOT  # "plots/performance/multiple_module_input"
-    # where models live (Andreas' area)
+    # where models live 
     dnn_models_base = f"/eos/user/{username_load_model_from[0]}/{username_load_model_from}/hgcal/dnn_models"
 
     for idx in ACTIVE_MULTI_DNN_RUNS:
